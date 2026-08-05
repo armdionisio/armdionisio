@@ -46,14 +46,6 @@ Je m'intéresse à la conception de systèmes électroniques et embarqués, à l
 
 ## 🚀 Projets
 
-### 🎯 Accélération CNN sur FPGA
-Développement d'un accélérateur matériel pour réseaux de neurones convolutifs avec **Vitis HLS**.
-
-- Implémentation de la rétropropagation (*backpropagation*)
-- Optimisation HLS avec `PIPELINE`, `UNROLL`, `DATAFLOW`, `ARRAY_PARTITION`, etc.
-- Travail avec **Vitis HLS / Vivado**
-- Exploration de l'accélération matérielle pour l'IA embarquée
-
 ### 🎲 Détection et comptage de faces de dés
 Projet de vision par ordinateur basé sur **YOLO et CNN**.
 
@@ -89,8 +81,8 @@ Projet autour de l'induction électromagnétique et de la conception électroniq
 ## 📫 Me contacter
 
 - 💼 [LinkedIn](https://www.linkedin.com/)
-- 📧 **Email :** *votre-email@example.com*
-- 🌐 **GitHub :** [github.com/votre-username](https://github.com/votre-username)
+- 📧 **Email :** *dionisiohebo7@gmail.com*
+- 🌐 **GitHub :** [github.com/armdionisio](https://github.com/armdionisio)
 
 ---
 
