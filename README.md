@@ -46,6 +46,30 @@ Je m'intéresse à la conception de systèmes électroniques et embarqués, à l
 
 ## 🚀 Projets
 
+🌐 **[Voir mon portfolio complet (FR/EN)](https://armdionisio.github.io/Portfolio/)**
+
+### 📡 Radar passif GRAVES
+Projet tutoré de BUT3 : réception des échos du radar spatial GRAVES (143,05 MHz) et estimation de leur direction d'arrivée.
+
+- Deux **USRP-2900** et un **KrakenSDR**
+- Traitement en **Python** et **GNU Radio**
+- [Code](https://github.com/spirid0c/PTUT_GRAVES) · [Présentation](https://armdionisio.github.io/Portfolio/project6.html)
+
+### 🎮 JRC, jeu de rapidité collaboratif
+Conception d'une carte de jeu, du cahier des charges à la soudure CMS.
+
+- **ATmega328P**, LED RGB et liaison USB-UART
+- Schéma et routage sous **KiCad**
+- [Code](https://github.com/armdionisio/JRC) · [Présentation](https://armdionisio.github.io/Portfolio/project5.html)
+
+### 🧠 Entraînement d'un CNN sur FPGA
+Stage de deux mois à l'Université de Málaga : rétropropagation en C++ avec **Vitis HLS**.
+
+### 🌦️ Station météo IoT
+Firmware **STM32**, publication sur ThingSpeak et tableau de bord web.
+
+- [Code](https://github.com/armdionisio/meteo_impoz) · [Tableau de bord](https://armdionisio.github.io/meteo_impoz/)
+
 ### 🎲 Détection et comptage de faces de dés
 Projet de vision par ordinateur basé sur **YOLO et CNN**.
 
@@ -80,7 +104,7 @@ Projet autour de l'induction électromagnétique et de la conception électroniq
 
 ## 📫 Me contacter
 
-- 💼 [LinkedIn](https://www.linkedin.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/dionisio-hebo)
 - 📧 **Email :** *dionisiohebo7@gmail.com*
 - 🌐 **GitHub :** [github.com/armdionisio](https://github.com/armdionisio)
 
